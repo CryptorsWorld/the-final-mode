@@ -1,0 +1,17 @@
+{
+  "name": "the-final-mode-core",
+  "version": "1.0.0",
+  "description": "Transparent, fully-tested distribution core for The Final Mode — pro-rata holder rewards, eligibility + pool exclusion, vesting schedules, and bonding-curve math. Pure, auditable, zero runtime dependencies.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://finalmode.fun",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
